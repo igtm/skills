@@ -1,11 +1,11 @@
 ---
-name: explainer-studio
+name: agent-studio
 description: 技術解説動画の制作を独立チーム（複数ロールのサブエージェント）に委任する。参考映像、一次情報、視聴者の要望から、検証済みの動画と再制作可能な素材を納品する。
 metadata:
   version: "0.0.1"
 ---
 
-# Explainer Studio
+# Agent Studio
 
 参考映像・一次情報・依頼ブリーフから、独立した制作チームに技術解説動画の制作・検証・修正・納品までを一貫して委任するスキル。
 
